@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clarion is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://clarionhealth.com
+Clarion is an AI-powered front office automation platform for medical practices. It learns practice rules, answers phones, books appointments, converts referrals, handles billing inquiries, and provides 24/7 patient support, reducing missed calls and lost revenue while streamlining scheduling, referrals, and patient engagement.
+
+**Areas:** Company · AI · Healthcare · Automation · FrontOffice
+
+## Clarion on APIs.io
+
+Everything profiled for Clarion is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clarion/](https://apis.io/providers/clarion/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [Clarion Call API](https://apis.io/apis/clarion/clarion-call-api/) — The Call API from Clarion, for call.
+- [Clarion Eligibility API](https://apis.io/apis/clarion/clarion-eligibility-api/) — The Eligibility API from Clarion, for eligibility.
+- [Clarion Health API](https://apis.io/apis/clarion/clarion-health-api/) — The Health API from Clarion, for health.
+- [Clarion Patient API](https://apis.io/apis/clarion/clarion-patient-api/) — The Patient API from Clarion, for patient.
+- [Clarion Phone Number API](https://apis.io/apis/clarion/clarion-phone-number-api/) — The Phone Number API from Clarion, for phone number.
+- [Clarion Sequence Manager API](https://apis.io/apis/clarion/clarion-sequence-manager-api/) — The Sequence Manager API from Clarion, for sequence manager.
+- [Clarion Tool API](https://apis.io/apis/clarion/clarion-tool-api/) — The Tool API from Clarion, for tool.
+- [Clarion Workflow API](https://apis.io/apis/clarion/clarion-workflow-api/) — The Workflow API from Clarion, for workflow.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Clarion Agentic Access](https://apis.io/agentic-access/clarion/clarion-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BatchUploadRequest](https://apis.io/schemas/clarion/clarion-batch-upload-request/)
+- [BatchUploadResponse](https://apis.io/schemas/clarion/clarion-batch-upload-response/)
+- [Call](https://apis.io/schemas/clarion/clarion-call/)
+- [FunctionTool](https://apis.io/schemas/clarion/clarion-function-tool/)
+- [PatientMatchResult](https://apis.io/schemas/clarion/clarion-patient-match-result/)
+- [Sequence](https://apis.io/schemas/clarion/clarion-sequence/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clarion Context](https://apis.io/jsonld/clarion/clarion-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clarion API Rules](https://apis.io/rules/clarion/clarion-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clarion Authentication](https://apis.io/security/clarion/clarion-authentication/)
+- [Clarion Domain Security](https://apis.io/security/clarion/clarion-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.clarionhealth.com/)
+- [Documentation](https://docs.clarionhealth.com/)
+- [Getting started](https://docs.clarionhealth.com/api-reference/introduction)
+- [API reference](https://docs.clarionhealth.com/introduction)
+- [Trust centre](https://trust.clarionhealth.com/)
+- [Terms of service](https://www.clarionhealth.com/terms-of-service)
+- [Privacy policy](https://www.clarionhealth.com/privacy-policy)
+- [Status](https://status.clarionhealth.com/)
+
+## API Evangelist rating
+
+**Kin Score 48.5** — developing · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 63.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 23.4 |
+
+**Agent readiness 53.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 17.6** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clarion/](https://apis.io/providers/clarion/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Clarion: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/clarion/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
